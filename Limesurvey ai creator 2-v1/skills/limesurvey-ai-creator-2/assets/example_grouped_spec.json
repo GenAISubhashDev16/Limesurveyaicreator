@@ -1,0 +1,20 @@
+{
+ "title": "Employee Satisfaction",
+ "language": "en",
+ "settings": {"format": "G"},
+ "groups": [
+  {"name": "Overall", "questions": [
+    {"type": "5", "text": "Overall satisfaction?", "mandatory": true}]},
+  {"name": "Work experience", "questions": [
+    {"type": "F", "text": "How far do you agree?", "subquestions": ["Workload is fair", "I feel valued"],
+     "options": ["Disagree", "Neutral", "Agree"]},
+    {"type": "L", "code": "Q003", "text": "Work mode?", "options": ["Office", "Hybrid", "Remote"], "none_option": true},
+    {"type": "M", "text": "Benefits used?", "subquestions": ["Health", "Training", "Gym"], "other": true},
+    {"type": "T", "text": "Why did you choose that work mode?", "relevance": "Q003 != \"99\""}]},
+  {"name": "Ranking", "questions": [
+    {"type": "R", "text": "Rank priorities", "options": ["Pay", "Growth", "Balance"]}]},
+  {"name": "Feedback", "questions": [
+    {"type": "T", "text": "Suggestions?"},
+    {"type": "D", "text": "Joining date?"}]}
+ ]
+}
